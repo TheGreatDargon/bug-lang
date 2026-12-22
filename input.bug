@@ -1,0 +1,31 @@
+// This is a test input, if this is working correctly it shouldn't see this comment
+
+if (true){
+    print("this works")
+}
+
+
+if (0 < 5) {
+    print()
+}
+else {
+    print("This shouldn't run")
+}
+
+int x = 5
+
+while (true) {
+    if (false) {
+        break
+    }
+    elif (x > 60){
+        break
+    }
+    else{
+        x++
+    }
+}
+
+return 0
+
+print("This should not \t print\nThis should not print\a")

@@ -1,0 +1,54 @@
+// If this is detected correctly it should tokenize all of these each line should contain a token, it should ignore this line
+
+// data types
+char
+double
+float
+int
+long
+short
+void
+bool
+
+// control flow
+
+break
+continue
+if
+elif
+else
+return
+while
+
+// other
+
+true
+false
++
+++
+-
+--
+/
+//
+*
+<
+>
+<=
+>=
+
+// Escape
+\n // newline
+\t // tab
+\r // return
+\\ // backslash
+\' // single-quote
+\" // double-quote
+\b // backspace
+\a // alert
+
+// functions
+
+print()
+
+// finally a random token
+asdlfkjl // This should just be a token
