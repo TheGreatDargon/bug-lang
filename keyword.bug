@@ -1,4 +1,5 @@
-// If this is detected correctly it should tokenize all of these each line should contain a token, it should ignore this line
+// This is a test file that lists the keywords, and other syntax characteristics of the language
+// If the tokenizer is working correctly there should be a token for each line in this file - minus the comments.
 
 // data types
 char
@@ -9,6 +10,7 @@ long
 short
 void
 bool
+string
 
 // control flow
 
@@ -35,20 +37,31 @@ false
 >
 <=
 >=
+{}
+()
+[]
+!=
+=
+==
+&&
+||
+!
+
+"" // String
 
 // Escape
-\n // newline
-\t // tab
-\r // return
-\\ // backslash
-\' // single-quote
-\" // double-quote
-\b // backspace
-\a // alert
+"\n" // newline
+"\t" // tab
+"\r" // return
+"\\" // backslash
+"\'" // single-quote
+"\"" // double-quote
+"\b" // backspace
+"\a" // alert
 
 // functions
 
 print()
 
-// finally a random token
+// finally a random token - Identifier token
 asdlfkjl // This should just be a token
