@@ -1,7 +1,5 @@
 #include <iostream>
-#include <fstream>
-#include <sstream>
-#include <string>
+#include "Lexer/lexer.hpp"
 
 int main(int argc, char* argv[]) {
     if (argc < 2) {
@@ -27,16 +25,10 @@ int main(int argc, char* argv[]) {
         }
     }
 
-    // TODO: Add functionality to read in multiple files
-    std::ifstream BuggyFile(argv[1]);
+    std::string file = argv[1];
 
-    std::stringstream buffer;
-    buffer << BuggyFile.rdbuf();
-    std::string code = buffer.str();
-
-    std::cout << code;
-
-    BuggyFile.close();
+    Lexer lexer;
+    lexer.lexicalAnalysis(file);
 
     return 0;
 }
