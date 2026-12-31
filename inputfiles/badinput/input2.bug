@@ -1,0 +1,17 @@
+if (2/0) { // Please don't miss the divide by 0 catch
+    print("Something went wrong...")
+}
+
+int c = 2.0 // c variable should not exist
+
+print(c) // If c doesn't exist what gets printed out? The design should just throw the entire print statement
+
+while(true) { // maybe we catch infinite loops I have not decided on this one yet
+    print("To infinity and beyond")
+}
+
+func int function_name() {
+    function_name() // Catch recursion, limit depth of recursion, if past the limit throw the entire function
+    return 0
+}
+

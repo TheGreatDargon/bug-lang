@@ -1,0 +1,5 @@
+print("Hello World!")
+
+pirnt("Hello World for the second time") // This should print, the function is mispelt
+
+// The program should still run, it will print "Hello World", then return 0

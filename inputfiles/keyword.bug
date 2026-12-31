@@ -62,6 +62,7 @@ false
 // functions
 
 print()
+func function_name() // Use function keyword to make declaring a function easier
 
 // finally a random token - Identifier token
 asdlfkjl // This should just be a token

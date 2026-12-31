@@ -33,24 +33,23 @@ The language is designed much like any other interpreter. It will have an tokeni
 
 ## Building
 
-You can build using another compiler but this program was tested using g++ to build with, and requires `c++ 17+`. There are currently no external dependencies included with the project.
-
-Requirements: `c++ 17+`
-
-To Build:
-
-On Linux/Mac/Powershell
+Requirements: CMake 3.16+ and a C++17 compiler (no external dependencies).
 
 ```bash
-g++ -std=c++17 src/main.cpp src/Lexer/lexer.cpp -o main
-./main <filename>.bug
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --config Release
 ```
 
-On Windows:
+### Running
 
-```cmd
-g++ -std=c++17 src/main.cpp src/Lexer/lexer.cpp -o main.exe
-.\main.exe <filename>.bug
+On Linux/macOS:
+
+```bash
+./build/bug_lang input.bug
 ```
 
-In the future I would like to use Cmake to build the program, but for now we are just building by passing each of the cpp files to the compiler.
+On Windows (Visual Studio multi-config generator):
+
+```powershell
+.\build\Release\bug_lang.exe input.bug
+```
